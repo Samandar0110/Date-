@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        .text{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 5px solid red;
+        }
+        .text2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 5px solid yellow;
+        }
+        .text3{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 5px solid green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    <h1 class="text"></h1>
+    <h1 class="text2"></h1>
+    <h1 class="text3"></h1>
+    <script>
+        const elText = document.querySelector(".text")
+        const elText2 = document.querySelector(".text2")
+        const elText3 = document.querySelector(".text3")
+        let currentDate = new Date()
+        elText.innerHTML = currentDate.getHours()
+        let currentDate2 = new Date()
+        elText2.innerHTML = currentDate2.getMinutes()
+        let currentDate3 = new Date()
+        elText3.innerHTML = currentDate3.getSeconds()
+    </script>
+</body>
+</html>
